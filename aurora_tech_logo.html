@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora Tech - Logomarca</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #0F0F23 0%, #1A1A2E 50%, #16213E 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            background: linear-gradient(45deg, #FF6B9D, #C147E9, #4ECDC4, #45B7D1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .logo-showcase {
+            display: grid;
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        .logo-section {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            padding: 3rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            color: #E0E0E0;
+        }
+
+        /* Logo Principal - Horizontal */
+        .logo-horizontal {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .aurora-icon {
+            position: relative;
+            width: 60px;
+            height: 60px;
+        }
+
+        .aurora-waves {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+        }
+
+        .wave {
+            position: absolute;
+            width: 100%;
+            height: 8px;
+            border-radius: 4px;
+            animation: aurora 3s ease-in-out infinite;
+        }
+
+        .wave-1 {
+            top: 20%;
+            background: linear-gradient(90deg, transparent, #FF6B9D, #C147E9, transparent);
+            animation-delay: 0s;
+        }
+
+        .wave-2 {
+            top: 40%;
+            background: linear-gradient(90deg, transparent, #C147E9, #4ECDC4, transparent);
+            animation-delay: 0.5s;
+        }
+
+        .wave-3 {
+            top: 60%;
+            background: linear-gradient(90deg, transparent, #4ECDC4, #45B7D1, transparent);
+            animation-delay: 1s;
+        }
+
+        @keyframes aurora {
+
+            0%,
+            100% {
+                opacity: 0.6;
+                transform: scaleX(0.8);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scaleX(1.2);
+            }
+        }
+
+        .company-name {
+            font-size: 2.8rem;
+            font-weight: 300;
+            letter-spacing: -0.02em;
+            background: linear-gradient(45deg, #FFFFFF, #E0E0E0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .tagline {
+            font-size: 0.9rem;
+            color: #B0B0B0;
+            font-weight: 400;
+            letter-spacing: 0.1em;
+            margin-left: 0.5rem;
+        }
+
+        /* Logo Vertical */
+        .logo-vertical {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .logo-vertical .aurora-icon {
+            width: 80px;
+            height: 80px;
+        }
+
+        .logo-vertical .company-name {
+            font-size: 2.2rem;
+        }
+
+        /* Ícone Solo */
+        .icon-only {
+            display: flex;
+            justify-content: center;
+            margin: 2rem 0;
+        }
+
+        .icon-large {
+            width: 120px;
+            height: 120px;
+        }
+
+        /* Versões Monocromáticas */
+        .mono-light {
+            filter: brightness(0) invert(1);
+        }
+
+        .mono-dark {
+            filter: brightness(0);
+        }
+
+        /* Fundos Alternativos */
+        .bg-light {
+            background: linear-gradient(135deg, #F8F9FA, #E9ECEF);
+            color: #212529;
+            border: 1px solid #DEE2E6;
+        }
+
+        .bg-light .company-name {
+            background: linear-gradient(45deg, #212529, #495057);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .bg-light .tagline {
+            color: #6C757D;
+        }
+
+        .bg-dark {
+            background: #000000;
+            border: 1px solid #333333;
+        }
+
+        /* Aplicações */
+        .applications {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .app-card {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .app-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .app-title {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: #4ECDC4;
+        }
+
+        .size-demo {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .size-16 {
+            transform: scale(0.3);
+        }
+
+        .size-32 {
+            transform: scale(0.5);
+        }
+
+        .size-64 {
+            transform: scale(0.8);
+        }
+
+        .size-128 {
+            transform: scale(1);
+        }
+
+        .responsive-demo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        /* Palette de Cores */
+        .color-palette {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        .color-swatch {
+            width: 60px;
+            height: 60px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: white;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .color-1 {
+            background: #FF6B9D;
+        }
+
+        .color-2 {
+            background: #C147E9;
+        }
+
+        .color-3 {
+            background: #4ECDC4;
+        }
+
+        .color-4 {
+            background: #45B7D1;
+        }
+
+        .color-5 {
+            background: #FFFFFF;
+            color: #333;
+            text-shadow: none;
+        }
+
+        @media (max-width: 768px) {
+            .company-name {
+                font-size: 2rem;
+            }
+
+            .logo-vertical .company-name {
+                font-size: 1.8rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .logo-section {
+                padding: 2rem 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Aurora Tech</h1>
+        <!-- Logo Principal Horizontal -->
+        <div class="logo-section">
+            <h2 class="section-title">Logomarca Principal - Horizontal</h2>
+            <div class="logo-horizontal">
+                <div class="aurora-icon">
+                    <div class="aurora-waves">
+                        <div class="wave wave-1"></div>
+                        <div class="wave wave-2"></div>
+                        <div class="wave wave-3"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="company-name">Aurora Tech</div>
+                    <div class="tagline">INNOVATION BEYOND HORIZONS</div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <!-- Logo Vertical -->
+        <div class="logo-section">
+            <h2 class="section-title">Versão Vertical</h2>
+            <div class="logo-vertical">
+                <div class="aurora-icon">
+                    <div class="aurora-waves">
+                        <div class="wave wave-1"></div>
+                        <div class="wave wave-2"></div>
+                        <div class="wave wave-3"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="company-name">Aurora Tech</div>
+                    <div class="tagline">INNOVATION BEYOND HORIZONS</div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <!-- Ícone Solo -->
+        <div class="logo-section">
+            <h2 class="section-title">Ícone Solo</h2>
+            <div class="icon-only">
+                <div class="aurora-icon icon-large">
+                    <div class="aurora-waves">
+                        <div class="wave wave-1"></div>
+                        <div class="wave wave-2"></div>
+                        <div class="wave wave-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <!-- Versões para Fundos Diferentes -->
+        <div class="logo-section bg-light">
+            <h2 class="section-title" style="color: #495057;">Versão para Fundo Claro</h2>
+            <div class="logo-horizontal">
+                <div class="aurora-icon">
+                    <div class="aurora-waves">
+                        <div class="wave wave-1"></div>
+                        <div class="wave wave-2"></div>
+                        <div class="wave wave-3"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="company-name">Aurora Tech</div>
+                    <div class="tagline">INNOVATION BEYOND HORIZONS</div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div class="logo-section bg-dark">
+            <h2 class="section-title">Versão para Fundo Escuro</h2>
+            <div class="logo-horizontal">
+                <div class="aurora-icon">
+                    <div class="aurora-waves">
+                        <div class="wave wave-1"></div>
+                        <div class="wave wave-2"></div>
+                        <div class="wave wave-3"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="company-name">Aurora Tech</div>
+                    <div class="tagline">INNOVATION BEYOND HORIZONS</div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <!-- Paleta de Cores -->
+        <div class="logo-section">
+            <h2 class="section-title">Paleta de Cores</h2>
+            <div class="color-palette">
+                <div class="color-swatch color-1">#FF6B9D</div>
+                <div class="color-swatch color-2">#C147E9</div>
+                <div class="color-swatch color-3">#4ECDC4</div>
+                <div class="color-swatch color-4">#45B7D1</div>
+                <div class="color-swatch color-5">#FFFFFF</div>
+            </div>
+        </div>
+        <br>
+        <!-- Demonstração de Tamanhos -->
+        <div class="logo-section">
+            <h2 class="section-title">Escalabilidade</h2>
+            <div class="size-demo">
+                <div class="logo-horizontal size-16">
+                    <div class="aurora-icon">
+                        <div class="aurora-waves">
+                            <div class="wave wave-1"></div>
+                            <div class="wave wave-2"></div>
+                            <div class="wave wave-3"></div>
+                        </div>
+                    </div>
+                    <div class="company-name">Aurora Tech</div>
+                </div>
+                <div class="logo-horizontal size-32">
+                    <div class="aurora-icon">
+                        <div class="aurora-waves">
+                            <div class="wave wave-1"></div>
+                            <div class="wave wave-2"></div>
+                            <div class="wave wave-3"></div>
+                        </div>
+                    </div>
+                    <div class="company-name">Aurora Tech</div>
+                </div>
+                <div class="logo-horizontal size-64">
+                    <div class="aurora-icon">
+                        <div class="aurora-waves">
+                            <div class="wave wave-1"></div>
+                            <div class="wave wave-2"></div>
+                            <div class="wave wave-3"></div>
+                        </div>
+                    </div>
+                    <div class="company-name">Aurora Tech</div>
+                </div>
+                <div class="logo-horizontal size-128">
+                    <div class="aurora-icon">
+                        <div class="aurora-waves">
+                            <div class="wave wave-1"></div>
+                            <div class="wave wave-2"></div>
+                            <div class="wave wave-3"></div>
+                        </div>
+                    </div>
+                    <div class="company-name">Aurora Tech</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Aplicações -->
+        <div class="applications">
+            <div class="app-card">
+                <div class="app-title">Website Header</div>
+                <div class="logo-horizontal" style="transform: scale(0.7);">
+                    <div class="aurora-icon">
+                        <div class="aurora-waves">
+                            <div class="wave wave-1"></div>
+                            <div class="wave wave-2"></div>
+                            <div class="wave wave-3"></div>
+                        </div>
+                    </div>
+                    <div class="company-name">Aurora Tech</div>
+                </div>
+            </div>
+
+            <div class="app-card">
+                <div class="app-title">App Icon</div>
+                <div class="icon-only">
+                    <div class="aurora-icon" style="transform: scale(0.8);">
+                        <div class="aurora-waves">
+                            <div class="wave wave-1"></div>
+                            <div class="wave wave-2"></div>
+                            <div class="wave wave-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="app-card">
+                <div class="app-title">Business Card</div>
+                <div class="logo-vertical" style="transform: scale(0.6);">
+                    <div class="aurora-icon">
+                        <div class="aurora-waves">
+                            <div class="wave wave-1"></div>
+                            <div class="wave wave-2"></div>
+                            <div class="wave wave-3"></div>
+                        </div>
+                    </div>
+                    <div class="company-name">Aurora Tech</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
